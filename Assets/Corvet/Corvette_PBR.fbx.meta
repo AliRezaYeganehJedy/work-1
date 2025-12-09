@@ -1,0 +1,479 @@
+fileFormatVersion: 2
+guid: 497237a5e945edf49b8cecdeee14fc1c
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Callipers
+    second: {fileID: 2100000, guid: 66238b877064f7e40b0a146c802cf669, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CarpaintBlack
+    second: {fileID: 2100000, guid: 056ad673aa09ef643a8cbdc0b7abdbf8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CarpaintMain
+    second: {fileID: 2100000, guid: 3a33b6f5c954b90459e06f03ee840f6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chrome
+    second: {fileID: 2100000, guid: 74a64e8c183ce9c4e93182ae85891d03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Chrome_Dark
+    second: {fileID: 2100000, guid: c30022134fa0bc3408a376d954a8d746, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Corvette_Logo
+    second: {fileID: 2100000, guid: 539f1bbf152f9374bad8714e9fe56947, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass
+    second: {fileID: 2100000, guid: 78c4befcad5361f4cbd5234d944e8d56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GlassColorful
+    second: {fileID: 2100000, guid: 504a3e6e847ea5047a8bfdab475ad4b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass_Transparent
+    second: {fileID: 2100000, guid: 5222f3f7cfebbb9489ed564d20701353, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Infinite_Black
+    second: {fileID: 2100000, guid: b8f3a528672b8cc48a8822c76369a1d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Interior
+    second: {fileID: 2100000, guid: 3cb853d812cb9934ebf20bd3fef67c13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal_Rough_Black
+    second: {fileID: 2100000, guid: a3870db11dd3994498dcfcbe919a7051, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal_rough_Texture
+    second: {fileID: 2100000, guid: f3d8e1700bf230640933eb44d61f4a48, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NumberBlue
+    second: {fileID: 2100000, guid: 121c751c1c601994aa527b85d716013c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NumberDark
+    second: {fileID: 2100000, guid: b717646d3fec8764099ed089329db31c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NumberGreen
+    second: {fileID: 2100000, guid: 08280a7bb9b2812408c8d2cc7ed0384c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NumberWhite
+    second: {fileID: 2100000, guid: 337173d7342b762498d086b8b6dfc27a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastic_Black
+    second: {fileID: 2100000, guid: 8765bf4799b494842828b8e0c470e54d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rim Paint_Texture
+    second: {fileID: 2100000, guid: cf90d384bdc2e19419f76b4cf1dc58fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rotor_Texture
+    second: {fileID: 2100000, guid: 2be83fb6830c4a24bb019cfb0bde46a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber_Black
+    second: {fileID: 2100000, guid: c11eaf550436a84428bba72bc3f004a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tire Texture
+    second: {fileID: 2100000, guid: 48a6343ab250b5841ab8e8b5c8ed2166, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BRotor_Diffuse
+    second: {fileID: 2800000, guid: 1608838821d26684db4c8df46bf3395c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BRotor_Normal
+    second: {fileID: 2800000, guid: 909b48d3533279b4db9f4f5f9d7dec2b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BRotor_Roughness
+    second: {fileID: 2800000, guid: 4b6076401db269943872d1ac83925cfa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BlackPlastic_Diffuse
+    second: {fileID: 2800000, guid: d1c3db50039346b46af1170a06b16260, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BlackPlastic_Roughness
+    second: {fileID: 2800000, guid: f83a287a57acc9444a42346580435893, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Brotor_Metallic
+    second: {fileID: 2800000, guid: 4f0bfa315d22ef146afbca0b85ed00a4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Callipers_Diffuse
+    second: {fileID: 2800000, guid: 4412f5b5ac4bdd54cae82f7be18e16df, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Callipers_Metallic
+    second: {fileID: 2800000, guid: 564b87fec5a76564997096032fc00290, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Callipers_Normal
+    second: {fileID: 2800000, guid: 710273a8c756c1d46aeb9bd5c80286ee, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Callipers_Roughness
+    second: {fileID: 2800000, guid: 2eb386a73a8cff44894b96dd044f1985, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintBlack_Diffuse
+    second: {fileID: 2800000, guid: 22419dc231050f045b8cf3f9f34cb98e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintBlack_Metallic
+    second: {fileID: 2800000, guid: ba019b579a8db5048a76dc9ec6cb3201, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintBlack_Normal
+    second: {fileID: 2800000, guid: 5f645a1c86c6c94449731892eb28648b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintBlack_Roughness
+    second: {fileID: 2800000, guid: d65233ebd37fd6848aad6179535c968e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintMain_Diffuse
+    second: {fileID: 2800000, guid: 93148ec050698984d9fec4677ca6875d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintMain_Metallic
+    second: {fileID: 2800000, guid: 67c3cf57b583513489896b10f30a25eb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintMain_Normal
+    second: {fileID: 2800000, guid: 76c673252a0461042bba0719d1d30a0e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: CarpaintMain_Roughness
+    second: {fileID: 2800000, guid: 4a7546e27e0fe5a4c810b3655ecdb1ec, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChromeDark_Diffuse
+    second: {fileID: 2800000, guid: 064b9a14c87b3984e833556ea985ee37, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChromeDark_Metallic
+    second: {fileID: 2800000, guid: 7718360bca026ef45bd6fe97bc0f56b5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChromeDark_Normal
+    second: {fileID: 2800000, guid: 22784b80168bf2d46a823dee3d1bf19a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChromeDark_Roughness
+    second: {fileID: 2800000, guid: f01f5aba16f66d34281449827ce5e0e3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chrome_Diffuse
+    second: {fileID: 2800000, guid: 1738cd6de62d4324fa08a91dabf128ea, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chrome_Metallic
+    second: {fileID: 2800000, guid: 7331c7bd1119c5b42aa5215b46355185, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chrome_Normal
+    second: {fileID: 2800000, guid: cd73acbd40cc7bf49823020aebfbf724, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Chrome_Roughness
+    second: {fileID: 2800000, guid: 0438786ac870ed54eaa4c0deb93f9d7f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Corvette_logo_Diffuse
+    second: {fileID: 2800000, guid: 27f4c26910dea5041938edda8fe777d1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Corvette_logo_Metallic
+    second: {fileID: 2800000, guid: 903f5f9e77963e74a866b1b6e90291b6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GlassColor_Diffuse
+    second: {fileID: 2800000, guid: b7dc417f4f2e6d844af0bbabd900ed28, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GlassColor_Normal
+    second: {fileID: 2800000, guid: e100be11bd2d45f45b2955c740937744, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GlassColor_Roughness
+    second: {fileID: 2800000, guid: 3db2cc23833f50a4b8469aee41567c9f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GlassTransparent_Diffuse
+    second: {fileID: 2800000, guid: 1c08c275d37929746a78d61d7e0d23c2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: GlassTransparent_Roughness
+    second: {fileID: 2800000, guid: 106a1a23e1b637b45b20753fd2a85fd7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Glass_Diffuse
+    second: {fileID: 2800000, guid: f488f9980294a3a48b6de94db59410c1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Glass_Roughness
+    second: {fileID: 2800000, guid: d5c78ede90c1e3c4bbb308cc9260f533, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Interior_Diffuse
+    second: {fileID: 2800000, guid: 42fb5e8a36159b641ae7abdca5cfddb9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Interior_Roughness
+    second: {fileID: 2800000, guid: aca0808a51fc24843a63d0f1fceb2a70, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Logo_Roughness
+    second: {fileID: 2800000, guid: 074c512cc2d7a2649a082a22b2ca5402, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalBlack_Diffuse
+    second: {fileID: 2800000, guid: 7b2cafb7fbf45874cb9974e2b437c209, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalBlack_Metallic
+    second: {fileID: 2800000, guid: e6bb3423845c39c4783efcabae1467d4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalBlack_Roughness
+    second: {fileID: 2800000, guid: 824d74186243aea45b1e0e7f27174b17, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalRough_Diffuse
+    second: {fileID: 2800000, guid: 72657d15bd041a540ac2fd41465b2f38, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalRough_Metallic
+    second: {fileID: 2800000, guid: 8c9097598a8c39548ba8923dc4505f15, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalRough_Normal
+    second: {fileID: 2800000, guid: d6759d0ab36045c42b385f4a146a7224, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: MetalRough_Roughness
+    second: {fileID: 2800000, guid: 9d3436e6c77463945b70c7d3e7a145b0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RimPaint_Diffuse
+    second: {fileID: 2800000, guid: d2a8ce6479d9a9248817700cd0733bd9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RimPaint_Metallic
+    second: {fileID: 2800000, guid: da9063e365bc55649b7d295b6560d233, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RimPaint_Normal
+    second: {fileID: 2800000, guid: 401efc5409aaf514eabb6971b4a3855f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: RimPaint_Roughness
+    second: {fileID: 2800000, guid: 44b65fd1f9deed241925b027a0e0b41a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Tire_Diffuse
+    second: {fileID: 2800000, guid: b29d14a26a3eb2e49843a41075edf285, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Tire_Normal
+    second: {fileID: 2800000, guid: 5b4a1e89afde4984784e497805bf2923, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Tire_Roughness
+    second: {fileID: 2800000, guid: e921371db02452d498995297011fbc86, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
